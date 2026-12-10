@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Choose a chat",
+    "description": "Adds a Chats card on the right sidebar Start page, in the same row as Workspace files, New terminal, and Browser. Choosing a session opens it beside the current chat. Hover a workspace to show the new-chat plus, or add a workspace from a folder. The list matches the sidebar and sends nothing to the model. Turning the plugin off removes the card."
+  }
+}
